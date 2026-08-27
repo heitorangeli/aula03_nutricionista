@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nome": "Ana",
+    "data": "2026-08-27",
+    "peso": 68.5,
+    "altura": 165
+  },
+  {
+    "id": 2,
+    "nome": "Nomecriativo",
+    "data": "2026-08-26",
+    "peso": 82.0,
+    "altura": 178
+  },
+  {
+    "id": 3,
+    "nome": "Criatividade",
+    "data": "2026-08-25",
+    "peso": 55.4,
+    "altura": 160
+  }
+]

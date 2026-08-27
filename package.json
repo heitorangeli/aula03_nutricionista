@@ -1,0 +1,16 @@
+{
+  "name": "nutricionista",
+  "version": "1.0.0",
+  "description": "Consulta",
+  "main": "consulta.js",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "heitorangeli",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
